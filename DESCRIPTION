@@ -1,0 +1,28 @@
+Package: dsci310billboardanalysis
+Title: Billboard Analysis
+Version: 0.1.0
+Authors@R: 
+    c(
+      person("Tran Anh Thu", "Phung", role = c("aut", "cre"), email = "ptat1907@gmail.com"),
+      person("Anastasia", "Tountas", role = "aut"),
+      person("May Eindra", "Tet Toe", role = "aut"),
+      person("Harry", "Nguyen", role = "aut")
+    )
+Description: What the package does (one paragraph).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    broom,
+    caret,
+    dplyr,
+    readr,
+    stats,
+    stringr,
+    tibble,
+    tidyr
+Suggests:
+    testthat (>= 3.0.0),
+    here
+Config/testthat/edition: 3
