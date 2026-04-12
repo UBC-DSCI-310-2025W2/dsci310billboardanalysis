@@ -19,11 +19,36 @@ We aim to review pull requests within 7 days.
 
 ### Pull request process
 
-*   Fork the package and clone onto your computer. If you haven't done this before, we recommend using `usethis::create_from_github("UBC-DSCI-310-2025W2/dsci310billboardanalysis", fork = TRUE)`.
+*   Fork the package and clone onto your computer. If you haven't done this before, we recommend using: 
 
-*   Install all development dependencies with `devtools::install_dev_deps()`, and then make sure the package passes R CMD check by running `devtools::check()`. 
-    If R CMD check doesn't pass cleanly, it's a good idea to ask for help before continuing. 
-*   Create a Git branch for your pull request (PR). We recommend using `usethis::pr_init("brief-description-of-change")`, or creating a branch manually and opening a PR on GitHub.
+```r
+usethis::create_from_github("UBC-DSCI-310-2025W2/dsci310billboardanalysis", fork = TRUE)
+```
+
+*   Install all development dependencies with: 
+
+```r
+devtools::install_dev_deps()
+```
+
+*   Run package tests to ensure that all functions behave correctly.
+
+```r
+devtools::test()
+```
+
+*   Check the package passes the R CMD check: 
+
+```r
+devtools::check()
+```
+
+*   Create a Git branch for your pull request (PR). We recommend using the following code or creating a branch manually and opening a
+pull request on GitHub.
+
+```r
+usethis::pr_init("brief-description-of-change")
+```
 
 *   Make your changes, commit to git, and then create a PR by running `usethis::pr_push()`, and following the prompts in your browser.
     The title of your PR should briefly describe the change.

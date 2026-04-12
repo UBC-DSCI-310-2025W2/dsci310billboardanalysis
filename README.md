@@ -1,4 +1,4 @@
-# dsci-310-group-17-billboardanalysis
+# R Package: dsci310group17billboardanalysis
 [![R-CMD-check](https://github.com/UBC-DSCI-310-2025W2/dsci310billboardanalysis/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/UBC-DSCI-310-2025W2/YOUR-REPO-NAME/actions/workflows/R-CMD-check.yaml)
 
 ### An R package for preprocessing and analyzing Billboard Hot 100 Data.
@@ -20,8 +20,8 @@ At a high level, the package contains functions that assist in each part of the 
 
 | Function    | Purpose |
 |-------------|---------|
-| load_data   | Reads project data from URL.   |
-| compute_summary_stats   | Computes summary stats before EDA and analysis.   |
+| load_data   | Reads project data from URL or CSV   |
+| compute_summary_stats   | Computes summary stats before EDA and analysis   |
 | clean_and_join_billboard       | Reads, cleans, and joins billboard data   |
 | extract_genre_levels    | Extracts the genre labels from the data |
 | one_hot_encode_genre_with_levels | Performs one-hot encoding transformation on  fixed genre levels |
@@ -59,7 +59,7 @@ install.packages("devtools") #run if devtools is not yet installed
 devtools::install_github("UBC-DSCI-310-2025W2/dsci310billboardanalysis")
 ```
 
-## Useage 
+## Usage 
 In the desired script, load the library using: 
 
 ```r
