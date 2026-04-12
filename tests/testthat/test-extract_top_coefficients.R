@@ -12,6 +12,7 @@ mock_lm <- lm (
 )
 
 # Tests
+# Error Handling Tests - Invalid n Parameter
 ## Checking n
 test_that("n as a strings and throws an error", {
   expect_error(extract_top_coefficients(mock_lm, n ="10"))
@@ -45,6 +46,7 @@ test_that("n as NaN throws an error", {
   expect_error(extract_top_coefficients(mock_lm, n = NaN))
 })
 
+# Error Handling Tests - Invalid fit Parameter
 ## Checking fit
 test_that("fit without term/estimate columns, throws an error", {
   expect_error(extract_top_coefficients("not a model"))
@@ -58,6 +60,7 @@ test_that("NULL fit throws an error", {
   expect_error(extract_top_coefficients(NULL))
 })
 
+# Valid Input Tests - Basic Functionality
 # Simple use cases
 test_that("function works with default n (n = 15)", {
   expect_no_error(extract_top_coefficients(mock_lm))
@@ -68,6 +71,7 @@ test_that("function works with explicit n = 4", {
   expect_true(is.data.frame(result))
 })
 
+# Valid Input Tests - Output Structure
 # Checking output type
 test_that("result have all required columns", {
   result <- extract_top_coefficients(mock_lm, n = 4)
@@ -89,6 +93,7 @@ test_that("direction column in character type", {
   expect_type(result$direction, "character")
 })
 
+# Valid Input Tests - Output Correctness
 # Output content and correctness tests
 test_that("intercept is removed from output", {
   result <- extract_top_coefficients(mock_lm, n = 4)
@@ -106,6 +111,7 @@ test_that("return at most n rows", {
   expect_lte(nrow(result), 4)
 })
 
+# Edge Cases
 test_that("returns all rows when n exceed number of predictors", {
   result <- extract_top_coefficients(mock_lm, n = 20)
   expect_lte(nrow(result), 5)
@@ -129,6 +135,7 @@ test_that("direction matches sign of estimate", {
   ))
 })
 
+# Valid Input Tests - Term Formatting
 # Term formatting
 test_that("underscores in term names are replaced with spaces", {
   result <- extract_top_coefficients(mock_lm, n = 5)
