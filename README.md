@@ -42,10 +42,15 @@ package very specific and intended for use within the [Billboard Hot 100 Project
 
 ## Repository Structure
 dsci310billboardanalysis/
+
 |------- R #Contains scripts with packaged functions 
+
 |------- man/ #Documentation files
+
 |------- DESCRIPTION #Package metadata
+
 |------- tests/ Unit tests for package functions
+
 |------- README.md #Project overview
 
 ## Installation Instructions
@@ -63,8 +68,11 @@ library(dsci310billboardanalysis)
 ```
 
 Example workflow (only using first 3 functions): 
+
 data<- load_data()
+
 clean_data<- clean_and_join_billboard(data)
+
 summary_stats<-compute_summary_stats(clean_data)
 
 For help and details on function use, type the following command into the R Console:
