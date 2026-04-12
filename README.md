@@ -41,23 +41,22 @@ The integration of all these components, and the use cases of all of our functio
 package very specific and intended for use within the [Billboard Hot 100 Project](https://github.com/UBC-DSCI-310-2025W2/dsci-310-group-17). 
 
 ## Repository Structure
+
+```bash
 dsci310billboardanalysis/
-
-|------- R #Contains scripts with packaged functions 
-
-|------- man/ #Documentation files
-
-|------- DESCRIPTION #Package metadata
-
-|------- tests/ Unit tests for package functions
-
-|------- README.md #Project overview
+├── R/                # Contains scripts with packaged functions
+├── man/              # Documentation files
+├── DESCRIPTION       # Package metadata
+├── tests/            # Unit tests for package functions
+└── README.md         # Project overview
+```
 
 ## Installation Instructions
 Install the package in the R console using: 
 
 ```r
-install.packages(dsci310billboardanalysis)
+install.packages("devtools") #run if devtools is not yet installed
+devtools::install_github("UBC-DSCI-310-2025W2/dsci310billboardanalysis")
 ```
 
 ## Useage 
@@ -69,11 +68,11 @@ library(dsci310billboardanalysis)
 
 Example workflow (only using first 3 functions): 
 
-data<- load_data()
-
+```r
+data<- load_data("<URL>")
 clean_data<- clean_and_join_billboard(data)
-
 summary_stats<-compute_summary_stats(clean_data)
+```
 
 For help and details on function use, type the following command into the R Console:
 
