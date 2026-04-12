@@ -21,38 +21,41 @@ We aim to review pull requests within 7 days.
 
 *   Fork the package and clone onto your computer. If you haven't done this before, we recommend using: 
 
-```r
-usethis::create_from_github("UBC-DSCI-310-2025W2/dsci310billboardanalysis", fork = TRUE)
-```
+    ```r
+    usethis::create_from_github("UBC-DSCI-310-2025W2/dsci310billboardanalysis", fork = TRUE)
+    ```
 
 *   Install all development dependencies with: 
 
-```r
-devtools::install_dev_deps()
-```
+    ```r
+    devtools::install_dev_deps()
+    ```
 
 *   Run package tests to ensure that all functions behave correctly.
 
-```r
-devtools::test()
-```
+    ```r
+    devtools::test()
+    ```
 
 *   Check the package passes the R CMD check: 
-
-```r
-devtools::check()
-```
+    
+    ```r
+    devtools::check()
+    ```
 
 *   Create a Git branch for your pull request (PR). We recommend using the following code or creating a branch manually and opening a
 pull request on GitHub.
 
-```r
-usethis::pr_init("brief-description-of-change")
-```
+    ```r
+    usethis::pr_init("brief-description-of-change")
+    ```
 
-*   Make your changes, commit to git, and then create a PR by running `usethis::pr_push()`, and following the prompts in your browser.
-    The title of your PR should briefly describe the change.
-    The body of your PR should contain `Fixes #issue-number`.
+*   Make your changes, commit to git, and then create a PR by running the following command, and following the prompts in your browser.
+
+    ```r
+    usethis::pr_push()
+    ``` 
+    The title of your PR should briefly describe the change. The body of your PR should contain `Fixes #issue-number`.
 
 ### Code style
 
